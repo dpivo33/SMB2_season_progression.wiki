@@ -13,4 +13,5 @@ How to use the SMB2 Season Progression Tool:
 IMPORTANT NOTES:
 1.  The tool can ONLY be used on custom seasons that are currently in progress.  The program will close if you attempt to use it on a season that isn't custom.
 2.  The tool PERMANENTLY edits the custom teams that are participating in the custom season.  If you have custom teams that you want to keep, be sure to make a copy of them before using the tool.
+3.  Be sure to back up any data that is important to you!  Use the tool at your own risk.
 
